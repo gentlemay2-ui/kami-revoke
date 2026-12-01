@@ -1,8 +1,9 @@
 {
-  "updated": 1796129011,
-  "count": 2,
+  "updated": 1796129032,
+  "count": 3,
   "revoked": [
     "5dc1d7edb12b4d0aa915ab5ce82d1e4e6bdaa3772244196867f637da4d7a2d02",
-    "66dd5d9a5aa2e790b297318552e28477377fcc9e78696d071b86e49f23b9a9ad"
+    "66dd5d9a5aa2e790b297318552e28477377fcc9e78696d071b86e49f23b9a9ad",
+    "93bbdab65de3391190ecff724dfc7de7371c853af75472f078b4eae94e81e142"
   ]
 }
