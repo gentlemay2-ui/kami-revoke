@@ -1,5 +1,7 @@
 {
-  "updated": 1796130041,
-  "count": 0,
-  "revoked": []
+  "updated": 1796134321,
+  "count": 1,
+  "revoked": [
+    "c931df88f0c1662a1de68a26f267b0bc880621ff4939ddf4c61ed58f069d2b33"
+  ]
 }
